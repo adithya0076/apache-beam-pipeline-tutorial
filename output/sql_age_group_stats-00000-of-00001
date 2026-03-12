@@ -1,0 +1,3 @@
+age_group=YOUNG | emp_count=216 | total_salary=1609679.9599999993 | avg_salary=7452.222037 | min_salary=3014.37 | max_salary=11961.6
+age_group=MID | emp_count=275 | total_salary=1948570.0500000005 | avg_salary=7085.709273 | min_salary=3496.79 | max_salary=11437.34
+age_group=SENIOR | emp_count=509 | total_salary=4244382.49 | avg_salary=8338.668939 | min_salary=4658.27 | max_salary=11968.55

@@ -1,0 +1,16 @@
+2024-01-15T11:15:00 | Robert Johnson | SALARY | Amount=6500.00 | Period=LATE_MORNING
+2024-01-15T09:10:00 | Robert Johnson | BONUS | Amount=1500.00 | Period=EARLY_MORNING
+2024-01-15T11:45:00 | Sarah Wilson | SALARY | Amount=7000.00 | Period=LATE_MORNING
+2024-01-15T09:05:00 | Jane Smith | SALARY | Amount=4500.00 | Period=EARLY_MORNING
+2024-01-15T09:45:00 | Sarah Wilson | BONUS | Amount=2000.00 | Period=EARLY_MORNING
+2024-01-15T10:40:00 | John Doe | BONUS | Amount=800.00 | Period=MID_MORNING
+2024-01-15T10:10:00 | Lisa Anderson | SALARY | Amount=8000.00 | Period=MID_MORNING
+2024-01-15T11:00:00 | Jane Smith | BONUS | Amount=900.00 | Period=LATE_MORNING
+2024-01-15T11:50:00 | Lisa Anderson | BONUS | Amount=2500.00 | Period=LATE_MORNING
+2024-01-15T09:35:00 | Michael Davis | SALARY | Amount=4000.00 | Period=EARLY_MORNING
+2024-01-15T10:25:00 | James Taylor | BONUS | Amount=1200.00 | Period=MID_MORNING
+2024-01-15T09:00:00 | John Doe | SALARY | Amount=5000.00 | Period=EARLY_MORNING
+2024-01-15T11:30:00 | Emily Brown | BONUS | Amount=1000.00 | Period=LATE_MORNING
+2024-01-15T10:00:00 | David Martinez | SALARY | Amount=4800.00 | Period=MID_MORNING
+2024-01-15T09:20:00 | Emily Brown | SALARY | Amount=5200.00 | Period=EARLY_MORNING
+2024-01-15T10:55:00 | Patricia Thomas | SALARY | Amount=4200.00 | Period=MID_MORNING

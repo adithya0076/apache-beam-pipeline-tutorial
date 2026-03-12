@@ -1,0 +1,14 @@
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/CombineTransformPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/BeamSQLPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/StarterPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/WindowingTriggersPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/PartitionTransformPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/MapTransformPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/EventTimePipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/AdvancedStatsTransformPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/AdvancedETLPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/FilterAndDistinctPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/GcsAvroToBigQueryPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/ExecutionConceptsPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/JoinTransformPipeline.java
+/home/adithyarathnayake/Desktop/Projects/qi-etl-pipeline/src/main/java/com/example/CsvToAvroConverter.java
